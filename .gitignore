@@ -7,7 +7,7 @@ target/
 
 *.md
 
-
+.env
 ### STS ###
 .apt_generated
 .classpath
