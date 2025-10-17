@@ -325,20 +325,3 @@ include::{snippets}/get-task-by-id-not-found/response-fields.adoc[]
 | `taskId` | String | Task ID for task-related errors
 | `tagId` | String | Tag ID for tag-related errors
 
-== Google Calendar Integration
-
-Tasks with due dates are automatically synchronized with Google Calendar:
-
-* **Create**: New tasks create calendar events
-* **Update**: Task changes update calendar events
-* **Delete**: Task deletion removes calendar events
-
-Calendar integration requires user authorization and is handled asynchronously.
-
-== Rate Limiting
-
-API requests are subject to rate limiting. When limits are exceeded, the API returns a `429 Too Many Requests` response.
-
-== Support
-
-For API support and questions, please contact the development team.
